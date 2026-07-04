@@ -270,9 +270,23 @@ export default function Login() {
                 </div>
             </div>
 
-            <footer className="relative z-10 border-t-2 border-[#0F2540] mt-12 px-6 md:px-12 py-6 flex items-center justify-between text-xs text-[#0F2540]/70 font-mono uppercase tracking-widest bg-white">
-                <span>Trialrun · The fitting room at your door.</span>
-                <span>Vadodara → India · MVP</span>
+            <footer className="relative z-10 border-t-2 border-[#0F2540] mt-12 px-6 md:px-12 py-6 bg-white">
+                <div className="flex items-center justify-between text-xs text-[#0F2540]/70 font-mono uppercase tracking-widest gap-4 flex-wrap">
+                    <span>Trialrun · The fitting room at your door.</span>
+                    <span>Vadodara → India · MVP</span>
+                </div>
+                <div className="mt-4 flex justify-center" data-testid="founders-strip">
+                    <div className="inline-flex items-stretch border-2 border-[#0F2540] shadow-[6px_6px_0_0_#FF7A00] divide-x-2 divide-[#0F2540] bg-[#F5F1EA]">
+                        <div className="px-5 py-3 text-center">
+                            <div className="font-mono text-[9px] uppercase tracking-[0.3em] text-[#0F2540]/60">Founder</div>
+                            <div className="mt-1 font-heading font-black uppercase tracking-tight text-sm md:text-base">Patel Jeel</div>
+                        </div>
+                        <div className="px-5 py-3 text-center bg-white">
+                            <div className="font-mono text-[9px] uppercase tracking-[0.3em] text-[#0F2540]/60">Co-founder</div>
+                            <div className="mt-1 font-heading font-black uppercase tracking-tight text-sm md:text-base">Shah Shravan</div>
+                        </div>
+                    </div>
+                </div>
             </footer>
         </div>
     );
