@@ -28,11 +28,16 @@ export default function RoleLayout({ role, tabs = [], children, right = null }) 
         <div className={`min-h-screen ${dark ? "bg-ink text-white" : "bg-paper text-ink"}`}>
             <header className={`sticky top-0 z-30 ${theme.topBg} ${dark ? "border-b border-white/10" : "border-b border-black/10"} backdrop-blur`}>
                 <div className="px-6 md:px-10 h-16 flex items-center justify-between">
-                    <Link to="/" className="flex items-baseline gap-3">
-                        <span className="font-serif italic text-2xl leading-none">Doorstep</span>
-                        <span className="hidden sm:inline font-mono text-[10px] uppercase tracking-[0.3em] opacity-60">
-                            {role} · 10-min try-on
-                        </span>
+                    <Link to="/" className="flex items-center gap-3">
+                        <img src="https://customer-assets.emergentagent.com/job_wear-now-pay/artifacts/srxcd7yn_WhatsApp%20Image%202026-07-04%20at%207.23.52%20PM.jpeg" alt="Trialrun" className={`w-9 h-9 object-contain ${dark ? "invert-0" : ""}`} />
+                        <div className="flex items-baseline gap-3">
+                            <span className={`font-heading font-black text-xl leading-none tracking-tight`}>
+                                Trial<span className="text-[#FF7A00]">run</span>
+                            </span>
+                            <span className="hidden sm:inline font-mono text-[10px] uppercase tracking-[0.3em] opacity-60">
+                                {role} · 10-min try-on
+                            </span>
+                        </div>
                     </Link>
                     <nav className="hidden md:flex items-center gap-8">
                         {tabs.map((t) => (

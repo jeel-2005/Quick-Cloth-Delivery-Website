@@ -7,13 +7,13 @@ logger = logging.getLogger(__name__)
 
 
 SEED_USERS = [
-    {"email": "admin@tryon.dev", "name": "Aria Sterling", "role": Role.ADMIN, "city": "Bengaluru"},
-    {"email": "customer@tryon.dev", "name": "Neha Rao", "role": Role.CUSTOMER, "phone": "+91 98111 22001", "city": "Bengaluru"},
-    {"email": "customer2@tryon.dev", "name": "Kabir Mehta", "role": Role.CUSTOMER, "phone": "+91 98111 22002", "city": "Bengaluru"},
-    {"email": "shop@tryon.dev", "name": "Meera (Threads & Co.)", "role": Role.SHOP, "phone": "+91 98111 33001", "city": "Bengaluru"},
-    {"email": "shop2@tryon.dev", "name": "Rohan (Loom Lane)", "role": Role.SHOP, "phone": "+91 98111 33002", "city": "Bengaluru"},
-    {"email": "agent@tryon.dev", "name": "Vikram Singh", "role": Role.AGENT, "phone": "+91 98111 44001", "city": "Bengaluru"},
-    {"email": "agent2@tryon.dev", "name": "Priya Kumar", "role": Role.AGENT, "phone": "+91 98111 44002", "city": "Bengaluru"},
+    {"email": "admin@tryon.dev", "name": "Aria Sterling", "role": Role.ADMIN, "city": "Vadodara"},
+    {"email": "customer@tryon.dev", "name": "Neha Rao", "role": Role.CUSTOMER, "phone": "+91 98111 22001", "city": "Vadodara"},
+    {"email": "customer2@tryon.dev", "name": "Kabir Mehta", "role": Role.CUSTOMER, "phone": "+91 98111 22002", "city": "Vadodara"},
+    {"email": "shop@tryon.dev", "name": "Meera (Threads & Co.)", "role": Role.SHOP, "phone": "+91 98111 33001", "city": "Vadodara"},
+    {"email": "shop2@tryon.dev", "name": "Rohan (Loom Lane)", "role": Role.SHOP, "phone": "+91 98111 33002", "city": "Vadodara"},
+    {"email": "agent@tryon.dev", "name": "Vikram Singh", "role": Role.AGENT, "phone": "+91 98111 44001", "city": "Vadodara"},
+    {"email": "agent2@tryon.dev", "name": "Priya Kumar", "role": Role.AGENT, "phone": "+91 98111 44002", "city": "Vadodara"},
 ]
 
 SEED_STORES = [
@@ -22,9 +22,9 @@ SEED_STORES = [
         "owner_email": "shop@tryon.dev",
         "name": "Threads & Co.",
         "tagline": "Contemporary Indian minimalism",
-        "city": "Bengaluru",
-        "lat": 12.9784,
-        "lng": 77.6408,
+        "city": "Vadodara",
+        "lat": 22.3072,
+        "lng": 73.1812,
         "cover_image": "https://images.unsplash.com/photo-1621261027519-a71ac66d5a68?crop=entropy&cs=srgb&fm=jpg&ixlib=rb-4.1.0&q=85",
     },
     {
@@ -32,9 +32,9 @@ SEED_STORES = [
         "owner_email": "shop2@tryon.dev",
         "name": "Loom Lane",
         "tagline": "Denim and everyday tailoring",
-        "city": "Bengaluru",
-        "lat": 12.9352,
-        "lng": 77.6245,
+        "city": "Vadodara",
+        "lat": 22.3178,
+        "lng": 73.1900,
         "cover_image": "https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?crop=entropy&cs=srgb&fm=jpg&ixlib=rb-4.1.0&q=85",
     },
 ]
@@ -103,6 +103,9 @@ SEED_PRODUCTS = {
 
 async def run_seed():
     db = get_db()
+    # Rebrand migration — force all seeded users/stores to Vadodara
+    await db.users.update_many({"city": "Bengaluru"}, {"$set": {"city": "Vadodara"}})
+    await db.stores.update_many({"city": "Bengaluru"}, {"$set": {"city": "Vadodara"}})
     # Users
     email_to_id: dict[str, str] = {}
     for u in SEED_USERS:

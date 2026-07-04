@@ -12,7 +12,7 @@ const TABS = [
 export default function CustomerProductDetail() {
     const { id } = useParams();
     const [p, setP] = useState(null);
-    const [addr, setAddr] = useState("HSR Layout, Bengaluru 560102");
+    const [addr, setAddr] = useState("Alkapuri, Vadodara 390007");
     const [busy, setBusy] = useState(false);
     const nav = useNavigate();
 
@@ -26,8 +26,8 @@ export default function CustomerProductDetail() {
             const order = await api.post("/orders/create", {
                 items: [{ product_id: id, quantity: 1 }],
                 delivery_address: addr,
-                delivery_lat: 12.9082,
-                delivery_lng: 77.6476,
+                delivery_lat: 22.3072,
+                delivery_lng: 73.1812,
             }).then((r) => r.data);
 
             const origin = window.location.origin;

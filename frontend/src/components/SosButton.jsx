@@ -13,10 +13,10 @@ export default function SosButton({ orderId = null, tone = "light" }) {
         setBusy(true);
         // Attempt browser geolocation; fallback to Bengaluru center.
         const getCoords = () => new Promise((resolve) => {
-            if (!navigator.geolocation) return resolve({ lat: 12.9716, lng: 77.5946 });
+            if (!navigator.geolocation) return resolve({ lat: 22.3072, lng: 73.1812 });
             navigator.geolocation.getCurrentPosition(
                 (p) => resolve({ lat: p.coords.latitude, lng: p.coords.longitude }),
-                () => resolve({ lat: 12.9716, lng: 77.5946 }),
+                () => resolve({ lat: 22.3072, lng: 73.1812 }),
                 { timeout: 3000 }
             );
         });

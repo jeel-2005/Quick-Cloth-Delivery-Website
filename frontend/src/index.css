@@ -116,6 +116,12 @@ body.role-agent::-webkit-scrollbar-thumb, body.role-admin::-webkit-scrollbar-thu
 .no-scrollbar::-webkit-scrollbar { display: none; }
 .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
 
+/* Float animation for ambient blobs on the landing */
+@keyframes float {
+    0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }
+    50%      { transform: translate3d(20px, -30px, 0) rotate(3deg); }
+}
+
 /* Editorial link underline */
 .editorial-link {
     position: relative;

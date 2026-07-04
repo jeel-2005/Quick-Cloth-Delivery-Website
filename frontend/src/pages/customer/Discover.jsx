@@ -30,7 +30,7 @@ export default function CustomerDiscover() {
         <RoleLayout role="customer" tabs={CUSTOMER_TABS}>
             {/* Editorial hero */}
             <section className="px-6 md:px-12 pt-10 pb-6 border-b border-black/10">
-                <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-stone">The Fitting Room · Live in Bengaluru</div>
+                <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-stone">The Fitting Room · Live in Vadodara</div>
                 <h1 className="mt-4 font-serif text-5xl md:text-7xl leading-[0.95] tracking-tight" data-testid="customer-hero-title">
                     What are you<br /><em>trying on</em> tonight?
                 </h1>

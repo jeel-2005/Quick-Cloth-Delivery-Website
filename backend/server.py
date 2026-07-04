@@ -27,14 +27,14 @@ logging.basicConfig(
 )
 logger = logging.getLogger(__name__)
 
-app = FastAPI(title="10-Minute Try-On Marketplace")
+app = FastAPI(title="Trialrun · 10-Minute Try-On Marketplace")
 
 api = APIRouter(prefix="/api")
 
 
 @api.get("/")
 async def root():
-    return {"message": "10-Minute Try-On Marketplace API", "ok": True}
+    return {"message": "Trialrun — 10-Minute Try-On Marketplace API", "ok": True}
 
 
 @api.get("/health")
