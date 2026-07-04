@@ -1,0 +1,153 @@
+{
+  "theme": "Editorial Fashion meets Utilitarian Command",
+  "archetype": "Hybrid: Luxury/Editorial (Customer/Shop) & Swiss Brutalist/Performance Pro (Agent/Admin)",
+  "color_palette": {
+    "global": {
+      "obsidian_black": "#0A0A0A",
+      "pure_white": "#FFFFFF",
+      "editorial_off_white": "#FAF9F6",
+      "stone_gray": "#8C8C8C",
+      "panic_red": "#FF0033",
+      "electric_blaze": "#FF3B30",
+      "volt_blue": "#007AFF"
+    },
+    "roles": {
+      "customer": {
+        "background": "#FAF9F6",
+        "text": "#0A0A0A",
+        "primary_button": "#0A0A0A",
+        "primary_button_text": "#FFFFFF",
+        "timer_active": "#0A0A0A",
+        "timer_urgent": "#FF3B30"
+      },
+      "shop_owner": {
+        "background": "#FFFFFF",
+        "text": "#0A0A0A",
+        "surface": "#FAF9F6",
+        "border": "#E5E5E5"
+      },
+      "delivery_agent": {
+        "background": "#0A0A0A",
+        "text": "#FFFFFF",
+        "surface": "#18181B",
+        "accent": "#00FF66",
+        "map_route": "#007AFF"
+      },
+      "admin": {
+        "background": "#0A0A0A",
+        "text": "#FFFFFF",
+        "surface": "#121212",
+        "border": "#333333",
+        "alert": "#FF0033"
+      }
+    }
+  },
+  "typography": {
+    "fonts": {
+      "serif_display": "Bodoni Moda, serif",
+      "sans_heading": "Cabinet Grotesk, sans-serif",
+      "sans_body": "Satoshi, sans-serif",
+      "mono_data": "JetBrains Mono, monospace"
+    },
+    "rules": {
+      "customer_hero": "text-5xl sm:text-6xl+ font-serif_display tracking-tighter leading-none text-obsidian_black",
+      "agent_heading": "text-3xl font-sans_heading font-black tracking-tight text-white uppercase",
+      "timer_display": "text-7xl font-mono_data tracking-tighter leading-none",
+      "body_text": "text-base font-sans_body leading-relaxed text-stone_gray"
+    }
+  },
+  "spacing_and_layout": {
+    "general": {
+      "container_padding": "px-6 md:px-12 lg:px-24",
+      "section_gap": "gap-16 md:gap-32",
+      "border_radius": "rounded-none"
+    },
+    "grids": {
+      "editorial_bento": "grid grid-cols-1 md:grid-cols-12 gap-8",
+      "admin_dense": "grid grid-cols-1 md:grid-cols-4 gap-4"
+    }
+  },
+  "components": {
+    "timer_countdown": {
+      "style": "fixed or sticky element, massive monospace typography. Starts solid black/white depending on theme. At 2:00 remaining, switches to panic_red (#FF0033) and pulses.",
+      "classes": "font-mono_data font-black text-6xl md:text-8xl tabular-nums tracking-tighter"
+    },
+    "sos_panic_button": {
+      "style": "Floating Action Button or highly prominent header button. Must feel critical.",
+      "classes": "bg-[#FF0033] text-white font-sans_heading font-bold uppercase tracking-widest rounded-full shadow-[0_0_20px_rgba(255,0,51,0.5)] hover:bg-red-700 transition-colors px-6 py-3",
+      "animation": "animate-pulse for the ring around it when hovered or active"
+    },
+    "keep_return_decision": {
+      "style": "Massive split screen or full-width binary buttons. High contrast.",
+      "keep_classes": "w-full py-6 bg-obsidian_black text-white font-sans_heading text-2xl uppercase tracking-widest hover:bg-gray-900 transition-colors border-2 border-obsidian_black",
+      "return_classes": "w-full py-6 bg-transparent text-obsidian_black font-sans_heading text-2xl uppercase tracking-widest hover:bg-gray-100 transition-colors border-2 border-obsidian_black"
+    },
+    "otp_login": {
+      "style": "Minimalist editorial form. No boxes around inputs. Bottom borders only.",
+      "input_classes": "w-full border-b-2 border-obsidian_black bg-transparent py-4 text-2xl font-mono_data focus:outline-none focus:border-volt_blue transition-colors",
+      "button_classes": "mt-8 w-full bg-obsidian_black text-white py-4 font-sans_heading uppercase tracking-widest"
+    },
+    "map_tracking": {
+      "style": "Dark mode map for agents/customers. High contrast route lines.",
+      "marker_agent": "Neon green dot with pulsating radar ring",
+      "marker_customer": "Solid white square"
+    }
+  },
+  "role_interfaces": {
+    "customer": {
+      "vibe": "Immersive, magazine-like. Large imagery, generous negative space. Uses Bodoni Moda heavily.",
+      "key_elements": [
+        "Editorial product bento grids",
+        "Fixed bottom 'Live Try-On' drawer during the 10-minute window",
+        "Large 'Keep or Return' decision UI"
+      ]
+    },
+    "shop_owner": {
+      "vibe": "Boutique back-office. Clean, off-white, structured but soft.",
+      "key_elements": [
+        "Kanban board for order fulfillment (Pending, Packing, Out, Try-On, Returned/Sold)",
+        "Catalog management grid with subtle borders"
+      ]
+    },
+    "delivery_agent": {
+      "vibe": "Tactical, utilitarian. Dark mode only. Built for outdoor visibility.",
+      "key_elements": [
+        "Massive tap targets for 'Accept Order', 'Scan QR', 'Confirm Delivery'",
+        "Live map taking up 60% of viewport",
+        "Prominent SOS button at top right"
+      ]
+    },
+    "admin": {
+      "vibe": "Command center. High-density data, strict grids, dark mode, monospace heavy.",
+      "key_elements": [
+        "Real-time WebSocket event feed",
+        "Escrow management ledger table",
+        "SOS alert flash screen (entire screen flashes red if an agent/customer hits SOS)"
+      ]
+    }
+  },
+  "media": {
+    "customer_hero": {
+      "url": "https://images.unsplash.com/photo-1549291501-ecf9d358cf99?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2OTV8MHwxfHNlYXJjaHwzfHxoaWdoJTIwZmFzaGlvbiUyMG1vZGVsJTIwc3RyZWV0JTIwc3R5bGV8ZW58MHx8fHwxNzgzMTg5MTkyfDA&ixlib=rb-4.1.0&q=85",
+      "description": "High fashion street style model for the landing page hero section."
+    },
+    "shop_background": {
+      "url": "https://images.unsplash.com/photo-1621261027519-a71ac66d5a68?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHwyfHxib3V0aXF1ZSUyMGNsb3RoaW5nJTIwcmFjayUyMG1pbmltYWx8ZW58MHx8fHwxNzgzMTg5MTkyfDA&ixlib=rb-4.1.0&q=85",
+      "description": "Minimal boutique clothing rack, useful for shop owner onboarding or header background."
+    },
+    "agent_hero": {
+      "url": "https://images.unsplash.com/photo-1762320723943-527ff68405c3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTJ8MHwxfHNlYXJjaHwyfHxkZWxpdmVyeSUyMGRyaXZlciUyMHBhY2thZ2UlMjB1cmJhbnxlbnwwfHx8fDE3ODMxODkxOTJ8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Urban delivery driver, useful for Agent login/landing screen."
+    }
+  },
+  "instructions_to_main_agent": [
+    "Strictly follow the color palettes per role. Do not bleed customer light theme into the agent dark theme.",
+    "Implement Bodoni Moda for Customer/Shop headings and Cabinet Grotesk for Agent/Admin headings. Use Satoshi for all body text.",
+    "Ensure all interactive elements have a `data-testid` attribute in kebab-case based on their role.",
+    "Avoid Shadcn Cards for Customer and Shop views; build custom HTML/Tailwind bento layouts to achieve the editorial feel.",
+    "The 10-minute timer MUST use JetBrains Mono and implement the color change to panic_red at <= 2:00.",
+    "Do NOT use standard HTML inputs for complex interactions; heavily customize Shadcn components, removing generic borders to fit the editorial aesthetic.",
+    "Never use generic centered card grids. Use bento layouts with overlapping elements and asymmetric gaps.",
+    "Use Phosphor icons (duotone for Customer/Shop, bold/fill for Agent/Admin) to match the distinct role aesthetics."
+  ]
+}
