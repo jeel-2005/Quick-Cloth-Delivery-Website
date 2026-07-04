@@ -143,18 +143,14 @@ export default function Login() {
                     </div>
 
                     {/* Stat strip */}
-                    <div className="grid grid-cols-3 border-2 border-[#0F2540] bg-white shadow-[8px_8px_0_0_#FFD84D]">
+                    <div className="grid grid-cols-2 border-2 border-[#0F2540] bg-white shadow-[8px_8px_0_0_#FFD84D]">
                         <div className="p-5 border-r-2 border-[#0F2540]">
                             <div className="font-mono text-[10px] uppercase tracking-[0.25em] text-[#0F2540]/60">Try window</div>
                             <div className="font-heading font-black text-4xl mt-1">10<span className="text-[#FF7A00]">:</span>00</div>
                         </div>
-                        <div className="p-5 border-r-2 border-[#0F2540]">
-                            <div className="font-mono text-[10px] uppercase tracking-[0.25em] text-[#0F2540]/60">Return fee</div>
-                            <div className="font-heading font-black text-4xl mt-1">₹<span className="text-[#FF7A00]">0</span></div>
-                        </div>
                         <div className="p-5">
-                            <div className="font-mono text-[10px] uppercase tracking-[0.25em] text-[#0F2540]/60">Live agents</div>
-                            <div className="font-heading font-black text-4xl mt-1">24<span className="text-[#FF7A00]">/</span>7</div>
+                            <div className="font-mono text-[10px] uppercase tracking-[0.25em] text-[#0F2540]/60">Doorstep policy</div>
+                            <div className="font-heading font-black text-4xl mt-1 uppercase tracking-tight">Instant<span className="text-[#FF7A00]"> Return</span></div>
                         </div>
                     </div>
                 </div>
